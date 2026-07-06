@@ -1,0 +1,15 @@
+.idea/
+.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.mp4
+
+# Local runtime data
+hubSpider/.venv/
+hubSpider/video/cookies.txt
+hubSpider/video/downloaded_*.txt
+hubSpider/video/video_id.txt
+hubSpider/video/video_url.txt
+hubSpider/video_url.txt
+test_out.txt
